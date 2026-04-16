@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url(./Montserrat-Regular.ttf);
+}
+
+body {
+    font-family: 'Montserrat';
+
+}
+
+button,
+input[type="submit"] {
+    font-family: 'Montserrat';
+    background-color: transparent;
+    border: 1px solid lightgreen;
+    padding: 10px 20px;
+}
+
+input {
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
